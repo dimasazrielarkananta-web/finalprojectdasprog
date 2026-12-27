@@ -1,0 +1,6 @@
+Semen|Semen Gresik|Semen untuk konstruksi bangunan|65000
+Cat|Cat Dulux|Cat tembok interior|150000
+Keramik|Keramik Roman|Keramik untuk lantai|85000
+Sanitasi|Kloset Toto|Perlengkapan kamar mandi|750000
+Elektronik|Lampu Philips|Lampu penerangan ruangan|45000
+Cat|Cat Dulux |Cat tembok interior|150000
