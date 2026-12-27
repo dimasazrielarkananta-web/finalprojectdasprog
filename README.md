@@ -44,7 +44,4 @@ Aplikasi memiliki lima kelompok barang:
 4. Program akan menampilkan menu utama.
 5. Pilih menu sesuai kebutuhan dengan memasukkan huruf yang tersedia.
 
-## 7. Teknologi yang Digunakan
-- Bahasa pemrograman C.
-- Code::Blocks sebagai IDE.
-- File TXT sebagai media penyimpanan data.
+
